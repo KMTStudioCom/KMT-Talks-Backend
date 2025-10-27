@@ -1,0 +1,12 @@
+test.ipynb
+__pycache__/
+poetry.lock
+app/logs/
+.env
+.env.*
+test.json
+test.mp4
+.DS_Store
+test.png
+tests/test_token.json
+tests/app/logs/
